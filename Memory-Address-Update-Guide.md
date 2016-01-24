@@ -72,9 +72,9 @@ This guide should explain how you can find and commit new memory addresses after
 
 22. Right-click to the pointer with the right ID an choose **Change record** and **Address**.
 
-   ![](https://raw.githubusercontent.com/MartinKuschnik/FFXIV-Zodiac-Glass/master/doc/pics/mem_update_guidedit_pointer_address.jpg)
+   ![](https://raw.githubusercontent.com/MartinKuschnik/FFXIV-Zodiac-Glass/master/doc/pics/mem_update_guide/edit_pointer_address.jpg)
 
-23. **Fork** the project and enter the new addresse into the [Zodiac Glass/FFXIV/FFXIVMemoryMap.cs](https://github.com/MartinKuschnik/FFXIV-Zodiac-Glass/blob/master/Zodiac%20Glass/FFXIV/FFXIVMemoryMap.cs) (**HEX**) and [MEMMAP](https://github.com/MartinKuschnik/FFXIV-Zodiac-Glass/blob/master/MEMMAP) (**NOT HEX**) files.
+23. **Fork** the project and enter the new addresse into the [Zodiac Glass/FFXIV/FFXIVMemoryMap.cs](https://github.com/MartinKuschnik/FFXIV-Zodiac-Glass/blob/master/Zodiac%20Glass/FFXIV/FFXIVMemoryMap.cs) (**HEX**) and [MEMMAP](https://github.com/MartinKuschnik/FFXIV-Zodiac-Glass/blob/master/MEMMAP) (**NOT HEX**) files. Normally only the base address should be different to the old address. Otherwise you have to subtract 8 from the last address (the Image below does it wrong).
 
    ![](https://raw.githubusercontent.com/MartinKuschnik/FFXIV-Zodiac-Glass/master/doc/pics/mem_update_guide/addresses_to_files.jpg)
 
